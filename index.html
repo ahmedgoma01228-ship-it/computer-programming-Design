@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مراجعة تصميم برامج الحاسب الآلي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">مراجعة تفاعلية</span>
+      <h1>تصميم برامج الحاسب الآلي</h1>
+      <p>ملخصات الأبواب الخمسة + صح وغلط + اختيار من متعدد</p>
+      <div class="hero-stats">
+        <div><strong>5</strong><span>أبواب</span></div>
+        <div><strong>25</strong><span>صح وغلط</span></div>
+        <div><strong>25</strong><span>اختيار من متعدد</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="chapter-nav" id="chapterNav" aria-label="الأبواب"></nav>
+    <section class="panel" id="chapterPanel">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow dark">محتوى المنهج</span>
+          <h2 id="chapterTitle">الباب الأول</h2>
+        </div>
+        <span class="chapter-number" id="chapterNumber">01</span>
+      </div>
+      <div id="summary" class="summary"></div>
+      <div class="quiz-toolbar">
+        <div>
+          <h3>اختبر نفسك</h3>
+          <p>اختار نوع الأسئلة، جاوب، وبعدها اعرف نتيجتك.</p>
+        </div>
+        <div class="quiz-switch">
+          <button class="type-btn active" data-type="tf">صح وغلط</button>
+          <button class="type-btn" data-type="mcq">اختيار من متعدد</button>
+        </div>
+      </div>
+      <div class="quiz-meta">
+        <span id="questionCount"></span>
+        <span id="progressText">لم تبدأ الاختبار بعد</span>
+      </div>
+      <div id="quiz"></div>
+      <div class="quiz-actions">
+        <button id="checkBtn" class="primary-btn">صحح إجاباتي</button>
+        <button id="resetBtn" class="secondary-btn">إعادة الاختبار</button>
+      </div>
+      <div id="result" class="result" aria-live="polite"></div>
+    </section>
+    <p class="notice"><strong>ملحوظة:</strong> تم اختيار أسئلة ورقة التدريبات المرتبطة بالأبواب الخمسة التي أرسلتها. الأسئلة الخاصة بموضوعات خارجها، مثل قواعد البيانات وهياكل البيانات وخرائط التدفق، غير مضافة هنا. بعض أسئلة الورقة بها صياغة أو كود غير سليم؛ تم تجنب تقديمها كإجابات مؤكدة.</p>
+  </main>
+  <footer>بالتوفيق في المذاكرة والامتحان ❤️</footer>
+  <script src="script.js"></script>
+</body>
+</html>
